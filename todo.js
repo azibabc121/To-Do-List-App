@@ -2,23 +2,23 @@ const inputBox = document.getElementById("input-box");
 const listcontainer = document.getElementById("list-container");
 
 function addtask()
-// {
-//     if(inputBox.value.trim() === '')
-//         {
-//             alert("You Must write something");
-//         }
+{
+    if(inputBox.value.trim() === '')
+        {
+            alert("You Must write something");
+        }
 
-//     else{
+    else{
          
-//         let li = document.createElement("li");
-//         li.innerHTML = inputBox.value;
-//         listcontainer.appendChild(li);
-//         let span = document.createElement("span");
-//         span.innerHTML="\u00d7";
-//         li.appendChild(span);
-//     }
-//     inputBox.value= "";
-//     saveData();
+        let li = document.createElement("li");
+        li.innerHTML = inputBox.value;
+        listcontainer.appendChild(li);
+        let span = document.createElement("span");
+        span.innerHTML="\u00d7";
+        li.appendChild(span);
+    }
+    inputBox.value= "";
+    saveData();
 }
 
 listcontainer.addEventListener("click" ,(e)=>
